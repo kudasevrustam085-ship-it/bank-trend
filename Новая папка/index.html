@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настольная книга менеджера | Учебный банк TREND</title>
+    <style>
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #c5a059;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            scroll-behavior: smooth;
+        }
+
+        /* Навигация */
+        nav {
+            background: var(--primary-color);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo { color: var(--white); font-weight: bold; font-size: 1.4rem; text-transform: uppercase; letter-spacing: 2px; }
+        .logo span { color: var(--secondary-color); }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: var(--white); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        nav ul li a:hover { color: var(--secondary-color); }
+
+        /* Основной контейнер */
+        .container {
+            max-width: 1000px;
+            margin: 100px auto 50px;
+            background: var(--white);
+            padding: 50px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1 { color: var(--primary-color); font-size: 2.2rem; line-height: 1.2; }
+        h2 { color: var(--primary-color); margin-top: 30px; border-left: 5px solid var(--secondary-color); padding-left: 15px; margin-bottom: 20px; clear: both; }
+        h3 { color: var(--primary-color); margin: 20px 0 10px; clear: both; }
+
+        p { margin-bottom: 20px; text-align: justify; }
+
+        /* Стили обтекания */
+        .img-wrap {
+            max-width: 45%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+        }
+
+        .left { float: left; margin: 10px 25px 20px 0; }
+        .right { float: right; margin: 10px 0 20px 25px; }
+
+        /* Содержание */
+        .toc {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 5px;
+            margin-bottom: 40px;
+            border: 1px solid #eee;
+        }
+
+        .toc h3 { margin-top: 0; }
+        .toc ul { list-style: none; }
+        .toc ul li { margin-bottom: 8px; }
+        .toc ul li a { color: var(--primary-color); text-decoration: none; font-weight: bold; }
+        .toc ul li a:hover { color: var(--secondary-color); }
+
+        footer { text-align: center; padding: 40px; background: var(--primary-color); color: var(--white); }
+
+        .highlight {
+            background: #fffbe6;
+            padding: 20px;
+            border-right: 4px solid var(--secondary-color);
+            font-style: italic;
+            margin: 20px 0;
+            clear: both;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            .img-wrap { float: none; max-width: 100%; margin: 20px 0; display: block; }
+            h1 { font-size: 1.6rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">BANK <span>TREND</span></div>
+        <ul>
+            <li><a href="#intro">Введение</a></li>
+            <li><a href="#chapter1">Глава 1</a></li>
+            <li><a href="#chapter2">Глава 2</a></li>
+            <li><a href="#chapter3">Глава 3</a></li>
+            <li><a href="#chapter4">Глава 4</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+    <header>
+        <h1>Настольная книга клиентского менеджера учебного банка «TREND»</h1>
+        <p>Университетский колледж ОГУ | Профессиональное пособие</p>
+    </header>
+
+    <div class="toc">
+        <h3>Содержание</h3>
+        <ul>
+            <li><a href="#intro">1. Введение: Миссия и концепция банка</a></li>
+            <li><a href="#chapter1">2. Глава 1: Идентификация личности и аудит документов</a></li>
+            <li><a href="#chapter2">3. Глава 2: Экспертиза подлинности денежных знаков</a></li>
+            <li><a href="#chapter3">4. Глава 3: Технические средства контроля (УФ и ИК)</a></li>
+            <li><a href="#chapter4">5. Глава 4: Регламент кассовых операций (Приход и Расход)</a></li>
+            <li><a href="#chapter5">6. Глава 5: Финансовая дисциплина и завершение дня</a></li>
+            <li><a href="#conclusion">7. Общий вывод</a></li>
+        </ul>
+    </div>
+
+    <section id="intro">
+        <h2>Введение: Миссия и концепция банка</h2>
+        <img src="pic1.jpg" alt="Обложка" class="img-wrap right">
+        <p>Настоящее издание является фундаментальным руководством для студентов и сотрудников учебного банка «TREND». Девиз «Будь в курсе, будь в тренде!» отражает современный подход к обучению специалистов банковского сектора в Университетском колледже ОГУ. Пособие аккумулирует требования законодательства РФ и нормативы Банка России, создавая среду, максимально приближенную к реальной операционной деятельности.</p>
+        <p>Основная цель книги — систематизация знаний в области обслуживания клиентов, работы с наличными денежными средствами и документарного обеспечения банковских процессов. Менеджер банка «TREND» — это не просто исполнитель, а эксперт, способный предотвратить финансовые риски на этапе идентификации и приемки ценностей.</p>
+    </section>
+
+    <section id="chapter1">
+        <h2>Глава 1. Идентификация личности и аудит документов</h2>
+        <img src="pic4.jpg" alt="Инструкция по паспорту" class="img-wrap left">
+        <p>Идентификация клиента — это первая линия защиты банка. Проверка паспорта гражданина РФ должна проводиться в строгой последовательности из 11 этапов: от снятия обложки и проверки всех страниц до сверки серии и номера на каждом развороте. Важнейшим этапом является проверка «розеток» на первой странице методом наложения и аудит 2-й и 3-й страниц на предмет подлинности печатей и отсутствия признаков переклейки фотографии. Любое расхождение в лазерной перфорации или наличие лишних отметок делает документ недействительным для проведения операций.</p>
+        <p>Помимо национального паспорта, в работе используются заграничные паспорта (со встроенными чипами в новых образцах) и СНИЛС, который проверяется по уникальному одиннадцатизначному номеру. Взаимоотношения с клиентом закрепляются документарно.</p>
+        <img src="pic2.jpg" alt="Образец заявления" class="img-wrap right">
+        <p>На примере заявления от ООО «Артсан» мы видим процесс открытия расчетного счета. В документе фиксируются ФИО руководителя и главного бухгалтера, ставятся их подписи и оттиск печати организации. На основании этих данных банк присваивает клиенту лицевой счет, который в дальнейшем используется для всех расчетных операций. Точность заполнения каждой буквы в таких формах является критически важной для юридической чистоты сделок.</p>
+    </section>
+
+    <section id="chapter2">
+        <h2>Глава 2. Экспертиза подлинности денежных знаков</h2>
+        <img src="pic7.jpg" alt="Банкнота 2000" class="img-wrap left">
+        <p>Экспертиза наличности требует от менеджера глубоких знаний защитных признаков банкнот. Особое внимание в учебной программе уделяется купюрам нового образца. Банкнота номиналом 2000 рублей снабжена оптически-переменным элементом: золотистым кольцом на изображении солнца, которое визуально перемещается при наклоне. Тщательно проработанный рельеф для слабовидящих на краях и высокотехнологичный микротекст с названиями городов Дальнего Востока делают эту банкноту одной из самых защищенных в мире.</p>
+        <p>Также менеджер обязан знать признаки памятных банкнот, таких как «Крымская» серия (100 рублей) с многотоновым водяным знаком и «Футбольная» серия (100 рублей) на полимерной основе. Знание карты защитных элементов позволяет менеджеру проводить первичную проверку за считанные секунды, не создавая очередей в кассовом узле.</p>
+    </section>
+
+    <section id="chapter3">
+        <h2>Глава 3. Технические средства контроля (УФ и ИК)</h2>
+        <img src="pic17.jpg" alt="ИК защита" class="img-wrap right">
+        <p>Для исключения человеческого фактора применяется инструментальный контроль. Ультрафиолетовые детекторы (DORS 60) выявляют от
